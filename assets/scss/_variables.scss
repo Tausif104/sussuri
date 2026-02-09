@@ -1,0 +1,56 @@
+// Prefix for :root CSS variables
+
+$variable-prefix: bi- !default;
+
+/*font Variables*/
+$red: "Caghen_Demo", sans-serif;
+$inter: "DM Sans", sans-serif;
+
+/*Color Variables*/
+$heading_color: #F5EFE9;
+$black: #171717;
+$off_white: #FFF8F4;
+
+$theme-colors: (
+  "dark": $heading_color,
+  "black": $black,
+  "off_white": $off_white
+);
+
+/*=================== fonts ====================*/
+
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+
+// Mixins
+@mixin transition($property: all, $duration: 300ms, $animate: linear, $delay: 0s) {
+  transition: $property $duration $animate $delay;
+}
+@font-face {
+  font-family: "Caghen_Demo";
+  src: url("../fonts/Caghen_Demo.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+// Placeholder Mixins
+
+@mixin placeholder {
+  &.placeholder {
+    @content;
+  }
+  &:-moz-placeholder {
+    @content;
+  }
+  &::-moz-placeholder {
+    @content;
+  }
+  &::-webkit-input-placeholder {
+    @content;
+  }
+}
+
+.col-md-offset-right-1,
+.col-lg-offset-right-1 {
+  margin-right: 8.33333333%;
+}
+// Font family link

@@ -1,0 +1,57 @@
+body {
+  font-family: var(--bi-Inter);
+}
+:focus {
+  outline: none;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Caghen_Demo", sans-serif;;
+  font-weight: 400;
+  color: var(--bi-black);
+}
+
+p {
+  font-family: var(--bi-Inter);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 30px;
+  color: #6B7280;
+}
+
+/** === Predefined Global Classes === **/
+button:focus {
+  outline: none;
+}
+a {
+  text-decoration: none;
+  &:hover {
+    text-decoration: none;
+  }
+}
+
+/**===== section padding scss =====**/
+.sec_padding {
+  padding: 120px 0px;
+}
+.sec_padding_two {
+  padding: 100px 0px;
+}
+/** ===== section title scss ====== **/
+
+/* End Title Area css
+============================================================================================ */
+
+
+.panel_section {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  will-change: transform;
+}

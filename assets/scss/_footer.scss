@@ -1,0 +1,115 @@
+.footer_area{
+  background: #171717;
+  padding-top: 120px;
+}
+
+.footer_widget {
+  margin-bottom: 30px;
+  .f_logo{
+    margin-bottom: 25px;
+    display: inline-block;
+  }
+  .f-title{
+    font-size: 22px;
+    font-family: $inter;
+    font-weight: 400;
+    color: #fff;
+    margin-bottom: 20px;
+  }
+  p{
+    color: rgba(255, 255, 255, 0.8);
+    a{
+      color: rgba(255, 255, 255, 0.8);
+      text-decoration: underline;
+      transition: all 0.2s linear;
+      &:hover{
+        color: #fff;
+      }
+    }
+  }
+  .social_icon{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    a{
+      display: inline-flex;
+    }
+  }
+  &.footer_about_widget{
+    padding-inline-end: 60px;
+  }
+  &.link_widget{
+    ul{
+      li{
+        a{
+          color: rgba(255, 255, 255, 0.8);
+          font-size: 18px;
+          font-family: $inter;
+          transition: all 0.2s linear;
+          &:hover{
+            color: #fff;
+          }
+        }
+        & + li{
+          margin-top: 12px;
+        }
+      }
+    }
+  }
+  .subcribe_form{
+    display: flex;
+    gap: 8px;
+    margin-top: 22px;
+    margin-bottom: 20px;
+    input{
+      height: 48px;
+      border: 1px solid #565656;
+      font-size: 18px;
+      color: #A0A0A0;
+      border-radius: 0px;
+      padding-left: 12px;
+      background: transparent;
+      flex: 1;
+    }
+    .theme_btn{
+      font-size: 16px;
+      padding: 11px 23px;
+    }
+  }
+}
+.footer_bottom{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 25px;
+  padding-bottom: 10px;
+  margin-top: 20px;
+  p{
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.8);
+    a{
+      color: rgba(255, 255, 255, 0.8);
+    }
+  }
+  .float-right{
+    display: flex;
+    li{
+      font-size: 18px;
+      color: rgba(255, 255, 255, 0.8);
+      & + li{
+        margin-inline-start: 16px;
+        &:before{
+          content: "";
+          width: 1px;
+          height: 17px;
+          background: #fff;
+          display: inline-block;
+          margin-inline-end: 16px;
+          position: relative;
+          top: 3px;
+        }
+      }
+    }
+  }
+}
